@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e2servicelist>
+  <e2service>
+    <e2servicename>Favoriten</e2servicename>
+    <e2servicereference>1:7:1:FFFFFF00:0:0:0:0:0:0:</e2servicereference>
+  </e2service>
+  <e2service>
+    <e2servicename>Popcorn</e2servicename>
+    <e2servicereference>1:7:1:4A3C:FFFF0000:0:0:0:0:0:</e2servicereference>
+  </e2service>
+</e2servicelist>

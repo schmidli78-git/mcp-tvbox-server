@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e2servicelist>
+  <e2service>
+    <e2servicename>Das Erste HD</e2servicename>
+    <e2servicereference>1:0:1:75E:801:7E4:FFFF0000:0:0:0:</e2servicereference>
+  </e2service>
+  <e2service>
+    <e2servicename>ZDF</e2servicename>
+    <e2servicereference>1:0:1:2B4D:43A:1:FFFF0000:0:0:0:</e2servicereference>
+  </e2service>
+  <e2service>
+    <e2servicename>SRF zwei HD</e2servicename>
+    <e2servicereference>1:0:1:2EF0:5E4:1:FFFF0000:0:0:0:</e2servicereference>
+  </e2service>
+  <e2service>
+    <e2servicename>SRF zwei</e2servicename>
+    <e2servicereference>1:0:1:2EF1:5E4:1:FFFF0000:0:0:0:</e2servicereference>
+  </e2service>
+  <e2service>
+    <e2servicename>tagesschau24</e2servicename>
+    <e2servicereference>1:0:1:75F:801:7E4:FFFF0000:0:0:0:</e2servicereference>
+  </e2service>
+  <e2service>
+    <e2servicename>Das Erste HD</e2servicename>
+    <e2servicereference>1:0:1:75E:801:7E4:FFFF0000:0:0:0:</e2servicereference>
+  </e2service>
+</e2servicelist>

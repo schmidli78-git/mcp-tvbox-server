@@ -1,0 +1,1 @@
+"""Shared helper modules: XML parsing, formatting, validation."""

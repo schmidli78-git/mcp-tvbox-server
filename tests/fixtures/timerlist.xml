@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e2timerlist>
+  <e2timer>
+    <e2servicename>Das Erste HD</e2servicename>
+    <e2servicereference>1:0:1:75E:801:7E4:FFFF0000:0:0:0:</e2servicereference>
+    <e2name>Tagesschau</e2name>
+    <e2timebegin>{FUTURE_BEGIN}</e2timebegin>
+    <e2timeend>{FUTURE_END}</e2timeend>
+    <e2state>0</e2state>
+    <e2disabled>0</e2disabled>
+  </e2timer>
+  <e2timer>
+    <e2servicename>ZDF</e2servicename>
+    <e2servicereference>1:0:1:2B4D:43A:1:FFFF0000:0:0:0:</e2servicereference>
+    <e2name>Wetter</e2name>
+    <e2timebegin>{PAST_BEGIN}</e2timebegin>
+    <e2timeend>{PAST_END}</e2timeend>
+    <e2state>3</e2state>
+    <e2disabled>0</e2disabled>
+  </e2timer>
+</e2timerlist>

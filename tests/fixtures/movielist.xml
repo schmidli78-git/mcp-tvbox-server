@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e2movielist>
+  <e2movie>
+    <e2filename>{MOVIE1}</e2filename>
+    <e2title>Tagesschau</e2title>
+    <e2description>Nachrichten.</e2description>
+    <e2time>{OLD_TIME}</e2time>
+    <e2length>3600</e2length>
+    <e2filesize>1000000</e2filesize>
+    <e2servicereference>1:0:1:75E:801:7E4:FFFF0000:0:0:0:</e2servicereference>
+    <e2servicename>Das Erste HD</e2servicename>
+  </e2movie>
+  <e2movie>
+    <e2filename>{MOVIE2}</e2filename>
+    <e2title>Wetter</e2title>
+    <e2description>Kurzbericht.</e2description>
+    <e2time>{NEW_TIME}</e2time>
+    <e2length>600</e2length>
+    <e2filesize>200000</e2filesize>
+    <e2servicereference>1:0:1:2B4D:43A:1:FFFF0000:0:0:0:</e2servicereference>
+    <e2servicename>ZDF</e2servicename>
+  </e2movie>
+</e2movielist>

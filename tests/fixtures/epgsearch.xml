@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e2epgsearch>
+  <e2event>
+    <e2eventid>2001</e2eventid>
+    <e2eventtitle>Tagesschau</e2eventtitle>
+    <e2eventdescription>Nachrichten.</e2eventdescription>
+    <e2eventstart>{NOW}</e2eventstart>
+    <e2eventduration>900</e2eventduration>
+    <e2eventservicename>Das Erste HD</e2eventservicename>
+    <e2eventservicereference>1:0:1:75E:801:7E4:FFFF0000:0:0:0:</e2eventservicereference>
+  </e2event>
+  <e2event>
+    <e2eventid>2002</e2eventid>
+    <e2eventtitle>Tagesschau 24</e2eventtitle>
+    <e2eventdescription>Alte Ausgabe.</e2eventdescription>
+    <e2eventstart>{PAST}</e2eventstart>
+    <e2eventduration>900</e2eventduration>
+    <e2eventservicename>tagesschau24</e2eventservicename>
+    <e2eventservicereference>1:0:1:75F:801:7E4:FFFF0000:0:0:0:</e2eventservicereference>
+  </e2event>
+  <e2event>
+    <e2eventid>2003</e2eventid>
+    <e2eventtitle>Tagesschau</e2eventtitle>
+    <e2eventdescription>Folgeausgabe.</e2eventdescription>
+    <e2eventstart>{FUTURE}</e2eventstart>
+    <e2eventduration>900</e2eventduration>
+    <e2eventservicename>ZDF</e2eventservicename>
+    <e2eventservicereference>1:0:1:2B4D:43A:1:FFFF0000:0:0:0:</e2eventservicereference>
+  </e2event>
+</e2epgsearch>
