@@ -143,4 +143,4 @@ Full reference of all tools with parameters, types, required parameters, example
 
 ## License
 
-The license is **not yet decided**. The project is not currently published under any specific open-source license.
+This project is licensed under the **MIT License** – see [LICENSE](LICENSE).

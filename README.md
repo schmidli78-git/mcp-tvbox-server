@@ -143,4 +143,4 @@ Vollständige Referenz aller Tools mit Parametern, Datentypen, Pflichtparametern
 
 ## Lizenz
 
-Die Lizenz ist noch **nicht festgelegt**. Das Projekt wird derzeit nicht unter einer bestimmten Open-Source-Lizenz veröffentlicht.
+Dieses Projekt steht unter der **MIT-Lizenz** – siehe [LICENSE](LICENSE).
