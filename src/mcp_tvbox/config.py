@@ -37,7 +37,7 @@ if not logger.handlers:
 
 BOX_URL = os.getenv(
     "ENIGMA2_URL",
-    "http://192.168.1.100",
+    "http://192.168.1.50",
 ).rstrip("/")
 
 BOX_USER = os.getenv("ENIGMA2_USER", "")
@@ -60,7 +60,7 @@ ALLOWED_HOSTS = [
     host.strip()
     for host in os.getenv(
         "MCP_ALLOWED_HOSTS",
-        f"192.168.1.109:{MCP_PORT},localhost:{MCP_PORT},127.0.0.1:{MCP_PORT}",
+        f"localhost:{MCP_PORT},127.0.0.1:{MCP_PORT}",
     ).split(",")
     if host.strip()
 ]
@@ -69,3 +69,16 @@ ALLOWED_ORIGINS = [
     f"http://{host}"
     for host in ALLOWED_HOSTS
 ]
+
+
+def is_delete_recording_enabled() -> bool:
+    """Check whether deleting recordings is explicitly enabled.
+
+    Reading the environment at call time (not import time) ensures the
+    configuration is evaluated consistently for every delete operation.
+    """
+
+    return os.getenv(
+        "TVBOX_ENABLE_DELETE_RECORDING",
+        "0",
+    ).strip().casefold() in ("1", "true", "yes")

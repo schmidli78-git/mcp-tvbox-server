@@ -1,4 +1,4 @@
-# Contributing to mcp-server-tvbox
+# Contributing to mcp-tvbox-server
 
 Thank you for your interest in contributing!
 
@@ -14,8 +14,8 @@ Thank you for your interest in contributing!
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/mcp-server-tvbox.git
-cd mcp-server-tvbox
+git clone https://github.com/schmidli78-git/mcp-tvbox-server.git
+cd mcp-tvbox-server
 
 # Create virtual environment
 python -m venv .venv

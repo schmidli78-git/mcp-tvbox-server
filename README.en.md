@@ -61,13 +61,13 @@ Full guide: [docs/en/installation.md](docs/en/installation.md)
 1. **Enable OpenWebif** – on the receiver under *Menu → Setup → OpenWebif* or via its web interface. Test from the server machine:
 
    ```bash
-   curl -i http://192.168.1.100/web/about
+   curl -i http://192.168.1.50/web/about
    ```
 
 2. **Configure** – set environment variables or use `.env.example` as a template:
 
    ```bash
-   export ENIGMA2_URL="http://192.168.1.100"
+   export ENIGMA2_URL="http://192.168.1.50"
    ```
 
 3. **Start:**
@@ -86,7 +86,7 @@ All configuration is done via environment variables. Key variables:
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `ENIGMA2_URL` | `http://192.168.1.100` | OpenWebif base URL of the receiver |
+| `ENIGMA2_URL` | `http://192.168.1.50` | OpenWebif base URL of the receiver |
 | `ENIGMA2_USER` / `ENIGMA2_PASSWORD` | *(empty)* | Optional OpenWebif credentials |
 | `ENIGMA2_MOVIE_DIR` | `/media/hdd/movie` | Recording directory |
 | `ENIGMA2_TIMEOUT` | `12` | HTTP read/write timeout (s) |
@@ -96,7 +96,7 @@ All configuration is done via environment variables. Key variables:
 | `MCP_HOST` | `0.0.0.0` | Bind address |
 | `MCP_PORT` | `8765` | Port |
 | `MCP_PATH` | `/mcp` | Streamable HTTP path |
-| `MCP_ALLOWED_HOSTS` | `192.168.1.109:8765,localhost:8765,127.0.0.1:8765` | Allowed Host headers (DNS rebinding protection) |
+| `MCP_ALLOWED_HOSTS` | `localhost:8765,127.0.0.1:8765` | Allowed Host headers (DNS rebinding protection) |
 | `MCP_LOG_LEVEL` | `INFO` | Log level |
 | `MCP_LOG_FILE` | *(empty)* | Optional log file |
 | `TVBOX_ENABLE_DELETE_RECORDING` | `0` | Explicit opt-in for `delete_recording` / `delete_recording_by_title` |

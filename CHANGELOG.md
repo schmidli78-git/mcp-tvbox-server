@@ -44,14 +44,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Initial modular structure
-- Phase 1: Bestandsaufnahme und Referenzverhalten
-- Phase 2: Modularisierung
-- Phase 3: MCP-Registrierung
-- Phase 4: Sicherheit und Robustheit
-- Phase 5: Tests und Kompatibilität
-- Phase 6: Packaging
+- 25 MCP tools for Enigma2 receivers (channels, EPG, timers, recordings, remote control)
+- Streamable HTTP transport with DNS rebinding protection
+- Recording delete opt-in (disabled by default)
+- Comprehensive test suite (83 tests)
+- Documentation in German and English
+- systemd service example
+- GitHub Actions CI workflow
 
 ---
 
-[Unreleased]: https://github.com/your-org/mcp-tvbox-server/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/your-org/mcp-tvbox-server/releases/tag/v0.1.0
+[Unreleased]: https://github.com/schmidli78-git/mcp-tvbox-server/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/schmidli78-git/mcp-tvbox-server/releases/tag/v0.1.0

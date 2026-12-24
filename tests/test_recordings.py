@@ -96,7 +96,8 @@ def test_play_last_recording(recordings_module, patch_get, fixture_xml):
     assert result["selection"] == "latest_completed_recording"
 
 
-def test_delete_recording_disabled_by_default(recordings_module, patch_get, fixture_xml):
+def test_delete_recording_disabled_by_default(recordings_module, patch_get, fixture_xml, monkeypatch):
+    monkeypatch.delenv("TVBOX_ENABLE_DELETE_RECORDING", raising=False)
     patch_get(recordings_module, {"/web/movielist": _movie_xml(fixture_xml)})
     with pytest.raises(RuntimeError, match="disabled"):
         recordings_module.delete_recording_by_title("Tagesschau")
@@ -104,7 +105,7 @@ def test_delete_recording_disabled_by_default(recordings_module, patch_get, fixt
 
 def test_delete_recording_enabled(recordings_module, monkeypatch, fixture_xml):
     # Enable delete opt-in for this test.
-    monkeypatch.setattr(recordings_module, "_DELETE_ENABLED", True)
+    monkeypatch.setenv("TVBOX_ENABLE_DELETE_RECORDING", "1")
     calls = []
 
     def fake_get(path, params=None):
@@ -123,10 +124,8 @@ def test_delete_recording_enabled(recordings_module, monkeypatch, fixture_xml):
 
 
 def test_delete_recording_by_title_unique(recordings_module, monkeypatch, fixture_xml):
-    # delete_recording_by_title checks os.getenv directly, not _DELETE_ENABLED.
-    # delete_recording checks _DELETE_ENABLED (module-level constant).
+    # Both delete functions use is_delete_recording_enabled() from config.
     monkeypatch.setenv("TVBOX_ENABLE_DELETE_RECORDING", "1")
-    monkeypatch.setattr(recordings_module, "_DELETE_ENABLED", True)
 
     def fake_get(path, params=None):
         if path == "/web/movielist":

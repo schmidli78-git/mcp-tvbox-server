@@ -8,6 +8,8 @@ from __future__ import annotations
 
 from typing import Any
 
+import httpx
+
 from mcp_tvbox.client import get
 from mcp_tvbox.config import BOX_URL
 from mcp_tvbox.helpers.xml import action_result, parse
@@ -49,7 +51,7 @@ def check_receiver_connection() -> dict[str, Any]:
             "response_excerpt": response[:400],
         }
 
-    except Exception as exc:
+    except (RuntimeError, httpx.RequestError) as exc:
         return {
             "url": BOX_URL,
             "reachable": False,

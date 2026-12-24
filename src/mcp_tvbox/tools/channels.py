@@ -9,6 +9,7 @@ from __future__ import annotations
 import re
 from typing import Annotated, Any
 
+import httpx
 from pydantic import Field
 
 from mcp_tvbox.client import get
@@ -89,7 +90,7 @@ def all_services() -> list[dict[str, str]]:
                 f"{path}: response contained no service records"
             )
 
-        except Exception as exc:
+        except (RuntimeError, httpx.RequestError) as exc:
             errors.append(f"{path}: {exc}")
 
     raise RuntimeError(

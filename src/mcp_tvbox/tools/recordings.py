@@ -17,7 +17,7 @@ from typing import Annotated, Any
 from pydantic import Field
 
 from mcp_tvbox.client import get
-from mcp_tvbox.config import MOVIE_DIR
+from mcp_tvbox.config import MOVIE_DIR, is_delete_recording_enabled
 from mcp_tvbox.helpers.formatting import (
     norm,
     parse_recording_duration,
@@ -25,9 +25,6 @@ from mcp_tvbox.helpers.formatting import (
 from mcp_tvbox.helpers.xml import action_result, records
 
 logger = logging.getLogger("TVBoxMCPServer")
-
-# Delete opt-in: check environment variable directly.
-_DELETE_ENABLED = os.getenv("TVBOX_ENABLE_DELETE_RECORDING", "0").strip().casefold() in ("1", "true", "yes")
 
 
 def _find_recording(
@@ -313,8 +310,7 @@ def delete_recording(
 ) -> dict[str, Any]:
     """Delete a recorded file using its exact filename from list_recordings. The file must be inside the configured recording directory; do not pass a path or an approximate title. No force deletion is used."""
 
-    # Phase 3: Delete opt-in check.
-    if not _DELETE_ENABLED:
+    if not is_delete_recording_enabled():
         raise RuntimeError(
             "Deleting recordings is disabled; set TVBOX_ENABLE_DELETE_RECORDING=1 to allow it."
         )
@@ -389,10 +385,7 @@ def delete_recording_by_title(
     if not isinstance(title, str) or not title.strip():
         raise ValueError("title must be a non-empty string")
 
-    # Phase 3: Delete opt-in check moved here from registry.
-    # The original script checked TOOL_REGISTRY visibility; now we check
-    # the environment variable directly.
-    if os.getenv("TVBOX_ENABLE_DELETE_RECORDING", "0").strip().casefold() not in ("1", "true", "yes"):
+    if not is_delete_recording_enabled():
         raise RuntimeError(
             "Deleting recordings is disabled; set TVBOX_ENABLE_DELETE_RECORDING=1 to allow it."
         )

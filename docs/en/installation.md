@@ -38,7 +38,7 @@ The server listens on `0.0.0.0:8765` at path `/mcp` by default.
 2. Test from the server machine:
 
    ```bash
-   curl -i http://192.168.1.100/web/about
+   curl -i http://192.168.1.50/web/about
    ```
 
 3. If authentication is enabled, set `ENIGMA2_USER` and `ENIGMA2_PASSWORD`.

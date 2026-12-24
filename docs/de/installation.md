@@ -38,7 +38,7 @@ Der Server lauscht standardmäßig auf `0.0.0.0:8765` unter dem Pfad `/mcp`.
 2. Von der Server-Maschine aus testen:
 
    ```bash
-   curl -i http://192.168.1.100/web/about
+   curl -i http://192.168.1.50/web/about
    ```
 
 3. Bei aktivierter Authentifizierung `ENIGMA2_USER` und `ENIGMA2_PASSWORD` setzen.

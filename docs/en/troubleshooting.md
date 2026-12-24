@@ -29,7 +29,7 @@ python -c "import mcp_tvbox; print(mcp_tvbox.__version__)"
 1. Check if the receiver is reachable on the LAN:
 
    ```bash
-   curl -i http://192.168.1.100/web/about
+   curl -i http://192.168.1.50/web/about
    ```
 
 2. Check `ENIGMA2_URL` (correct IP, no trailing slash).
@@ -58,7 +58,7 @@ Endpoint not available or wrong URL. Check OpenWebif version and URL.
 
 1. Check OpenWebif version (tested with OpenWebif 1.4.2).
 2. Check receiver log.
-3. Test endpoint manually: `curl http://192.168.1.100/web/getcurrent`
+3. Test endpoint manually: `curl http://192.168.1.50/web/getcurrent`
 
 ### "Deleting recordings is disabled"
 
@@ -88,7 +88,7 @@ Filename must be exactly from `list_recordings` and inside `ENIGMA2_MOVIE_DIR`.
 Host header not in `MCP_ALLOWED_HOSTS`. Add:
 
 ```bash
-export MCP_ALLOWED_HOSTS="192.168.1.109:8765,localhost:8765,127.0.0.1:8765,my-host:8765"
+export MCP_ALLOWED_HOSTS="localhost:8765,127.0.0.1:8765,my-host:8765"
 ```
 
 ---
