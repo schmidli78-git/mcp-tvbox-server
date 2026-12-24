@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e2response>
+  <e2state>False</e2state>
+  <e2statetext>Action failed: receiver rejected the request</e2statetext>
+</e2response>

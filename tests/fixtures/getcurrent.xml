@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e2getcurrent>
+  <e2servicename>Das Erste HD</e2servicename>
+  <e2servicereference>1:0:1:75E:801:7E4:FFFF0000:0:0:0:</e2servicereference>
+  <e2eventtitle>Tagesschau</e2eventtitle>
+  <e2eventdescription>Nachrichten aus dem In- und Ausland.</e2eventdescription>
+  <e2eventstart>1700000000</e2eventstart>
+  <e2eventduration>900</e2eventduration>
+  <e2eventcurrenttime>300</e2eventcurrenttime>
+  <e2eventremaining>600</e2eventremaining>
+</e2getcurrent>

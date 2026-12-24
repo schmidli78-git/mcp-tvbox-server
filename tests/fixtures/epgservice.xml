@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<e2epglist>
+  <e2event>
+    <e2eventid>1002</e2eventid>
+    <e2eventtitle>Wetter</e2eventtitle>
+    <e2eventdescription>Kurzbericht.</e2eventdescription>
+    <e2eventstart>{START2}</e2eventstart>
+    <e2eventduration>600</e2eventduration>
+  </e2event>
+  <e2event>
+    <e2eventid>1001</e2eventid>
+    <e2eventtitle>Tagesschau</e2eventtitle>
+    <e2eventdescription>Nachrichten aus dem In- und Ausland.</e2eventdescription>
+    <e2eventstart>{START}</e2eventstart>
+    <e2eventduration>900</e2eventduration>
+  </e2event>
+</e2epglist>
