@@ -6,8 +6,6 @@ no search_tools, no execute_tool.
 
 import asyncio
 
-import pytest
-
 from mcp_tvbox.registry import register_all_tools
 from mcp_tvbox.server import mcp
 

@@ -40,7 +40,16 @@ _http_client = httpx.Client(
     ),
 )
 
-atexit.register(_http_client.close)
+def close_client() -> None:
+    """Close the shared HTTP client.
+
+    Idempotent: calling it several times is safe. Used by the server
+    lifespan on shutdown; the atexit registration remains as a fallback.
+    """
+    _http_client.close()
+
+
+atexit.register(close_client)
 
 
 def get(

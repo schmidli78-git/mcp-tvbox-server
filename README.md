@@ -96,7 +96,7 @@ Alle Konfiguration erfolgt über Umgebungsvariablen. Wichtige Variablen:
 | `MCP_HOST` | `0.0.0.0` | Bind-Adresse |
 | `MCP_PORT` | `8765` | Port |
 | `MCP_PATH` | `/mcp` | Streamable-HTTP-Pfad |
-| `MCP_ALLOWED_HOSTS` | `localhost:8765,127.0.0.1:8765` | Erlaubte Host-Header (DNS-Rebinding-Schutz) |
+| `MCP_ALLOWED_HOSTS` | `localhost:8765,127.0.0.1:8765` | Erlaubte Host-Header (DNS-Rebinding-Schutz). **Wichtig:** Für Zugriff von Home Assistant oder anderen LAN-Geräten muss die Adresse **inklusive Port** eingetragen werden, z. B. `localhost:8765,127.0.0.1:8765,192.168.1.249:8765`. Auch ein DNS-Name (z. B. `kodi.local:8765`) ist möglich. |
 | `MCP_LOG_LEVEL` | `INFO` | Log-Level |
 | `MCP_LOG_FILE` | *(leer)* | Optionale Log-Datei |
 | `TVBOX_ENABLE_DELETE_RECORDING` | `0` | Explizite Freigabe für `delete_recording` / `delete_recording_by_title` |
@@ -117,7 +117,7 @@ http://<IP-DER-SERVER-MASCHINE>:8765/mcp
 
 ## Sicherheit
 
-- **DNS-Rebinding-Schutz** ist aktiviert; nur `MCP_ALLOWED_HOSTS` wird akzeptiert.
+- **DNS-Rebinding-Schutz** ist aktiviert; nur `MCP_ALLOWED_HOSTS` wird akzeptiert. Standardmässig sind nur `localhost:8765` und `127.0.0.1:8765` erlaubt – Zugriffe von anderen Geräten im LAN (z. B. Home Assistant) werden dadurch blockiert, solange die Server-Adresse nicht in `MCP_ALLOWED_HOSTS` eingetragen ist.
 - **Aufnahmen löschen** ist standardmäßig deaktiviert (`TVBOX_ENABLE_DELETE_RECORDING=0`). Die Freigabe wird unmittelbar in der Löschfunktion geprüft und kann nicht umgangen werden.
 - **Pfadvalidierung:** Aufnahmen müssen innerhalb von `ENIGMA2_MOVIE_DIR` liegen.
 - **Keine Passwörter in Logs.**

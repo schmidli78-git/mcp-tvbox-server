@@ -96,7 +96,7 @@ All configuration is done via environment variables. Key variables:
 | `MCP_HOST` | `0.0.0.0` | Bind address |
 | `MCP_PORT` | `8765` | Port |
 | `MCP_PATH` | `/mcp` | Streamable HTTP path |
-| `MCP_ALLOWED_HOSTS` | `localhost:8765,127.0.0.1:8765` | Allowed Host headers (DNS rebinding protection) |
+| `MCP_ALLOWED_HOSTS` | `localhost:8765,127.0.0.1:8765` | Allowed Host headers (DNS rebinding protection). **Important:** For access from Home Assistant or other LAN devices, the address **including port** must be listed, e.g. `localhost:8765,127.0.0.1:8765,192.168.1.249:8765`. A DNS name (e.g. `kodi.local:8765`) also works. |
 | `MCP_LOG_LEVEL` | `INFO` | Log level |
 | `MCP_LOG_FILE` | *(empty)* | Optional log file |
 | `TVBOX_ENABLE_DELETE_RECORDING` | `0` | Explicit opt-in for `delete_recording` / `delete_recording_by_title` |
@@ -117,7 +117,7 @@ http://<IP-OF-THE-SERVER-MACHINE>:8765/mcp
 
 ## Security
 
-- **DNS rebinding protection** is enabled; only `MCP_ALLOWED_HOSTS` is accepted.
+- **DNS rebinding protection** is enabled; only `MCP_ALLOWED_HOSTS` is accepted. By default only `localhost:8765` and `127.0.0.1:8765` are allowed – access from other LAN devices (e.g. Home Assistant) is blocked until the server address is added to `MCP_ALLOWED_HOSTS`.
 - **Deleting recordings** is disabled by default (`TVBOX_ENABLE_DELETE_RECORDING=0`). The opt-in is checked directly inside the delete function and cannot be bypassed.
 - **Path validation:** recordings must be inside `ENIGMA2_MOVIE_DIR`.
 - **No passwords in logs.**

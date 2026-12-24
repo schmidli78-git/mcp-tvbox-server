@@ -39,15 +39,17 @@ _BASE_ENV = {
 # Set environment BEFORE importing the package: config.py reads env at import.
 os.environ.update(_BASE_ENV)
 
-import mcp_tvbox.config as config  # noqa: E402
-import mcp_tvbox.client as client  # noqa: E402
-from mcp_tvbox.tools import (  # noqa: E402
+from mcp_tvbox import (
+    client,
+    config,
+)
+from mcp_tvbox.tools import (
     channels,
     epg,
-    timers,
+    receiver,
     recordings,
     remote,
-    receiver,
+    timers,
 )
 
 os.makedirs(MOVIE_DIR, exist_ok=True)

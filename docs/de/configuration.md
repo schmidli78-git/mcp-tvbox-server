@@ -22,7 +22,7 @@ Alle Konfiguration erfolgt über Umgebungsvariablen. Der Server lädt keine `.en
 | `MCP_HOST` | `0.0.0.0` | Bind-Adresse. |
 | `MCP_PORT` | `8765` | Port. |
 | `MCP_PATH` | `/mcp` | Streamable-HTTP-Pfad. |
-| `MCP_ALLOWED_HOSTS` | `localhost:8765,127.0.0.1:8765` | Komma-getrennte erlaubte Host-Header-Werte (DNS-Rebinding-Schutz). |
+| `MCP_ALLOWED_HOSTS` | `localhost:8765,127.0.0.1:8765` | Komma-getrennte erlaubte Host-Header-Werte (DNS-Rebinding-Schutz). **Wichtig:** Für Zugriff von Home Assistant oder anderen LAN-Geräten muss die Adresse **inklusive Port** eingetragen werden, z. B. `localhost:8765,127.0.0.1:8765,192.168.1.249:8765`. Auch ein DNS-Name (z. B. `kodi.local:8765`) ist möglich. |
 | `MCP_LOG_LEVEL` | `INFO` | Log-Level (DEBUG, INFO, WARNING, ERROR). |
 | `MCP_LOG_FILE` | *(leer)* | Optionale Log-Datei. |
 
@@ -42,7 +42,7 @@ export ENIGMA2_MOVIE_DIR="/media/hdd/movie"
 export MCP_HOST="0.0.0.0"
 export MCP_PORT="8765"
 export MCP_PATH="/mcp"
-export MCP_ALLOWED_HOSTS="localhost:8765,127.0.0.1:8765"
+export MCP_ALLOWED_HOSTS="localhost:8765,127.0.0.1:8765,192.168.1.249:8765"
 python -m mcp_tvbox
 ```
 

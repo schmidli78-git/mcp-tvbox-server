@@ -25,16 +25,22 @@ jobs:
       run: |
         python -m pip install --upgrade pip
         pip install -e ".[dev]"
-        pip install ruff
+        pip install ruff build
 
     - name: Lint with ruff
       run: |
-        ruff check src/
+        ruff check src tests
 
     - name: Test with pytest
       run: |
         pytest tests/ -v --tb=short
 
-    - name: Check package installation
+    - name: Build package
       run: |
+        python -m build
+
+    - name: Verify package installation
+      run: |
+        pip install dist/*.whl
         python -c "import mcp_tvbox; print(f'mcp_tvbox {mcp_tvbox.__version__} imported successfully')"
+        mcp-tvbox-server --help
